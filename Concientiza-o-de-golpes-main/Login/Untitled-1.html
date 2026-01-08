@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Pra Frente Brasil</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css.css">
+</head>
+<body>
+
+    <header>
+        <img src="banner_header_pra_frente_brasil.png" alt="Logo Topo">
+    </header>
+
+    <aside class="sidebar">
+        <ul class="menu-list">
+            <li class="menu-item">
+                <a href="#"><i class="fa-solid fa-house"></i></a>
+            </li>
+            <li class="menu-item">
+                <a href="#"><i class="fa-solid fa-file-shield"></i></a>
+            </li>
+            <li class="menu-item">
+                <a href="#"><i class="fa-solid fa-circle-question"></i></a>
+            </li>
+        </ul>
+    </aside>
+
+    <div class="content-body">
+        
+        <main>
+            <div class="login-box">
+                <h2>Acesse Abaixo com seu Login e Senha</h2>
+                
+                <form id="loginForm">
+                   <div class="form-group">
+                        <label>Conecte-se</label>
+                        <input type="text" id="usuario" placeholder="Informe seu login" required>
+                   </div>
+
+                    <div class="form-group">
+                        <label>Senha</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="senha" placeholder="Informe sua senha" required>
+                            <button type="button" id="togglePassword">Mostrar</button>
+                        </div>
+                    </div>
+
+                    <a href="#" class="recover-link">Recuperar Senha</a>
+
+                    <button type="submit" class="login-btn">
+                        Acessar <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                    </button>
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-left">
+                <img src="logo.png" alt="Logo Rodapé" class="logo-footer">
+            </div>
+            
+            <div class="footer-right">
+                <div class="languages">
+                    <button onclick="trocarIdioma('pt')">Português</button> |
+                    <button onclick="trocarIdioma('en')">Inglês</button> |
+                    <button onclick="trocarIdioma('es')">Espanhol</button>
+                </div>
+                <p class="copyright">© 2016-2026 Direitos Autorais: <a href="#">STISOFT</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <div class="vlibras-widget">
+        <button class="vlibras-button" id="vlibrasBtn" aria-label="Ativar VLibras">
+            <span class="vlibras-tooltip">Traduzir para Libras</span>
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <g class="hand">
+                    <ellipse cx="45" cy="60" rx="18" ry="25" fill="white" transform="rotate(-20 45 60)"/>
+                    <ellipse cx="35" cy="35" rx="6" ry="18" fill="white" transform="rotate(-30 35 35)"/>
+                    <ellipse cx="45" cy="28" rx="6" ry="20" fill="white" transform="rotate(-10 45 28)"/>
+                    <ellipse cx="55" cy="30" rx="6" ry="18" fill="white" transform="rotate(10 55 30)"/>
+                    <ellipse cx="63" cy="38" rx="6" ry="16" fill="white" transform="rotate(25 63 38)"/>
+                    <ellipse cx="28" cy="55" rx="7" ry="15" fill="white" transform="rotate(-60 28 55)"/>
+                </g>
+                <path d="M 75 45 Q 80 40 85 45" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M 75 55 Q 82 55 88 58" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M 73 65 Q 80 68 85 72" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+        </button>
+    </div>
+
+    <div class="vlibras-modal" id="vlibrasModal">
+        <div class="vlibras-modal-content">
+            <div class="vlibras-modal-header">
+                <h3>VLibras - Intérprete Virtual</h3>
+                <button class="close-button" id="closeModal" aria-label="Fechar">&times;</button>
+            </div>
+            <div class="vlibras-avatar">
+                <div class="avatar-person">
+                    <div class="head"></div>
+                    <div class="body"></div>
+                    <div class="arm-left"></div>
+                    <div class="arm-right"></div>
+                </div>
+            </div>
+            <div class="vlibras-info">
+                <p><strong>Intérprete virtual de Libras ativo!</strong></p>
+                <p>Selecione qualquer texto da página para ver a tradução em Língua Brasileira de Sinais.</p>
+                <div class="vlibras-status">
+                    <span class="status-dot"></span>
+                    <span>Sistema Ativo</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="google_translate_element" style="display:none;"></div>
+    <script src="script.js"></script>
+    
+    
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>

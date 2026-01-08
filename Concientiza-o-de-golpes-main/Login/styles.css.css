@@ -1,0 +1,551 @@
+/* --- RESET GERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex; 
+    background-color: #f4f6f8;
+    overflow: hidden;
+    /* Correção para o Google Tradutor não empurrar a tela */
+    top: 0 !important; 
+}
+
+/* --- HEADER (FIXO NO TOPO) --- */
+header {
+    background-color: #003366;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    padding-left: 90px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 20;
+}
+
+header img {
+    max-height: 70px;
+    right: 90%;
+}
+
+/* --- ESTILOS DA BARRA LATERAL (SIDEBAR) --- */
+.sidebar {
+    width: 70px;
+    background-color: #e9ecef;
+    height: calc(100vh - 90px);
+    margin-top: 90px; 
+    border-right: 1px solid #dce0e4;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+.menu-list {
+    list-style: none;
+}
+
+.menu-item {
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #dce0e4;
+    transition: background-color 0.3s;
+}
+
+.menu-item:hover {
+    background-color: #dde2e6;
+}
+
+.menu-item a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.menu-item i {
+    font-size: 24px;
+    color: #2c3e50;
+}
+
+/* --- WRAPPER DO CONTEÚDO (Lado Direito) --- */
+.content-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 90px);
+    margin-top: 90px;
+    overflow-y: auto;
+}
+
+/* --- MAIN (Login) --- */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    background-color: transparent;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* --- FORMULÁRIO --- */
+.form-group {
+    display: flex;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 4px;
+}
+
+.form-group label {
+    background-color: #f9f9f9;
+    padding: 10px 15px;
+    color: #555;
+    border-right: 1px solid #ddd;
+    min-width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.form-group input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    outline: none;
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Botão Senha */
+.password-wrapper {
+    flex: 1;
+    display: flex;
+}
+
+.password-wrapper input {
+    flex: 1;
+}
+
+.password-wrapper button {
+    background: #e9e9e9;
+    border: none;
+    border-left: 1px solid #ddd;
+    padding: 0 15px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.password-wrapper button:hover {
+    background: #dcdcdc;
+}
+
+.recover-link {
+    display: block;
+    text-align: right;
+    margin-bottom: 20px;
+    color: #4285f4;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.recover-link:hover {
+    text-decoration: underline;
+}
+
+.login-btn {
+    width: 100%;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.login-btn:hover {
+    background-color: #1557b0;
+}
+
+/* --- FOOTER (ATUALIZADO) --- */
+footer {
+    padding: 20px 40px;
+    border-top: 1px solid #ddd;
+    background-color: #f4f6f8;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    position: relative;
+    min-height: 100px;
+    flex-shrink: 0;
+}
+
+.logo-footer {
+    max-height: 80px;
+}
+
+.footer-right {
+    text-align: right;
+}
+
+.languages {
+    margin-bottom: 35px;
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+}
+
+/* ESTILO DOS BOTÕES DE IDIOMA */
+.languages button {
+    background: none;
+    border: none;
+    color: #666;
+    text-decoration: none;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-family: inherit;
+    padding: 0;
+    transition: color 0.3s;
+}
+
+.languages button:hover {
+    font-weight: bold;
+    color: #003366; /* Azul do Header */
+    text-decoration: underline;
+}
+
+.copyright {
+    color: #888;
+    font-size: 0.8rem;
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.copyright a {
+    color: #666;
+    text-decoration: underline;
+}
+
+/* --- WIDGET VLIBRAS --- */
+.vlibras-widget {
+    position: fixed;
+    bottom: 250px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.vlibras-button {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #1e5bc6 0%, #2962d6 100%);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(30, 91, 198, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.vlibras-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(30, 91, 198, 0.6);
+}
+
+.vlibras-button:active {
+    transform: scale(0.95);
+}
+
+.vlibras-button svg {
+    width: 35px;
+    height: 35px;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+}
+
+/* Tooltip */
+.vlibras-tooltip {
+    position: absolute;
+    right: 70px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #2962d6;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 500;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.vlibras-tooltip::after {
+    content: '';
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 8px solid transparent;
+    border-left-color: #2962d6;
+}
+
+.vlibras-button:hover .vlibras-tooltip {
+    opacity: 1;
+}
+
+/* Modal VLibras */
+.vlibras-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+}
+
+.vlibras-modal.active {
+    display: flex;
+}
+
+.vlibras-modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.vlibras-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.vlibras-modal-header h3 {
+    color: #2962d6;
+    font-size: 1.5rem;
+}
+
+.close-button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #666;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.close-button:hover {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.vlibras-avatar {
+    width: 100%;
+    height: 300px;
+    background: linear-gradient(135deg, #003366 0%, #1e5bc6 100%);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.avatar-person {
+    width: 150px;
+    height: 200px;
+    position: relative;
+    animation: wave 2s ease-in-out infinite;
+}
+
+@keyframes wave {
+    0%, 100% { transform: rotate(-5deg); }
+    50% { transform: rotate(5deg); }
+}
+
+.avatar-person .head {
+    width: 60px;
+    height: 70px;
+    background: #ffd4a3;
+    border-radius: 50% 50% 45% 45%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.avatar-person .head::before {
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65px;
+    height: 40px;
+    background: #3d2d1f;
+    border-radius: 50% 50% 0 0;
+}
+
+.avatar-person .body {
+    width: 70px;
+    height: 90px;
+    background: #2962d6;
+    border-radius: 15px 15px 20px 20px;
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.avatar-person .arm-left,
+.avatar-person .arm-right {
+    width: 25px;
+    height: 50px;
+    background: #ffd4a3;
+    border-radius: 12px;
+    position: absolute;
+    top: 75px;
+}
+
+.avatar-person .arm-left {
+    left: 15px;
+    transform: rotate(-45deg);
+}
+
+.avatar-person .arm-right {
+    right: 15px;
+    transform: rotate(45deg);
+}
+
+.vlibras-info {
+    text-align: center;
+    color: #666;
+}
+
+.vlibras-info p {
+    margin-bottom: 1rem;
+}
+
+.vlibras-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #4caf50;
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .vlibras-button {
+        width: 55px;
+        height: 55px;
+        bottom: 15px;
+        right: 15px;
+    }
+
+    .vlibras-button svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .vlibras-tooltip {
+        display: none;
+    }
+
+    .vlibras-modal-content {
+        padding: 1.5rem;
+    }
+
+    .vlibras-avatar {
+        height: 250px;
+    }
+}
+
+/* --- HACK PARA ESCONDER BARRA GOOGLE TRANSLATE --- */
+.goog-te-banner-frame {
+    display: none !important;
+}

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proteja-se Online - Conscientização Digital</title>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Proteja-se Online</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#ameacas">Ameaças</a></li>
+                <li><a href="#prevencao">Prevenção</a></li>
+                <li><a href="#teste">Teste seus Conhecimentos</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Proteja-se dos Golpes Digitais</h1>
+            <p>Aprenda a identificar e evitar golpes de engenharia social e phishing</p>
+            <a href="#ameacas" class="cta-button">Comece a Aprender</a>
+        </div>
+    </section>
+
+    <main>
+        <section id="ameacas" class="container">
+            <h2 class="section-title">Principais Ameaças Digitais</h2>
+            
+            <div class="threats-grid">
+                <div class="threat-card">
+                    <div class="threat-icon">📧</div>
+                    <h3>Phishing por Email</h3>
+                    <p>Emails falsos que imitam empresas legítimas para roubar dados pessoais, senhas e informações bancárias.</p>
+                    <strong>Exemplo:</strong> "Seu banco precisa que você confirme sua senha urgentemente..."
+                </div>
+
+                <div class="threat-card">
+                    <div class="threat-icon">💬</div>
+                    <h3>Engenharia Social</h3>
+                    <p>Manipulação psicológica para obter informações confidenciais através de ligações ou mensagens.</p>
+                    <strong>Exemplo:</strong> "Olá, sou do suporte técnico. Preciso que você me passe sua senha..."
+                </div>
+
+                <div class="threat-card">
+                    <div class="threat-icon">🔗</div>
+                    <h3>Links Maliciosos</h3>
+                    <p>Links que direcionam para sites falsos que imitam páginas originais para capturar dados.</p>
+                    <strong>Exemplo:</strong> Sites que imitam bancos, redes sociais ou lojas online.
+                </div>
+
+                <div class="threat-card">
+                    <div class="threat-icon">📱</div>
+                    <h3>Smishing (SMS)</h3>
+                    <p>Golpes aplicados através de mensagens de texto no celular.</p>
+                    <strong>Exemplo:</strong> "Você ganhou um prêmio! Clique no link para resgatar..."
+                </div>
+
+                <div class="threat-card">
+                    <div class="threat-icon">📞</div>
+                    <h3>Vishing (Voz)</h3>
+                    <p>Golpes aplicados por telefone, onde criminosos se passam por funcionários de empresas.</p>
+                    <strong>Exemplo:</strong> "Seu cartão foi clonado. Preciso dos dados para bloquear..."
+                </div>
+
+                <div class="threat-card">
+                    <div class="threat-icon">👥</div>
+                    <h3>Fake Profiles</h3>
+                    <p>Perfis falsos em redes sociais usados para estabelecer confiança antes do golpe.</p>
+                    <strong>Exemplo:</strong> Perfis que imitam pessoas conhecidas ou criam relacionamentos falsos.
+                </div>
+            </div>
+        </section>
+
+        <div class="tips-section" id="prevencao">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 20px;">Como se Proteger</h2>
+                <p style="text-align: center; font-size: 1.1rem; opacity: 0.9;">Siga estas dicas essenciais para manter sua segurança online</p>
+                
+                <div class="tips-grid">
+                    <div class="tip-item">
+                        <div class="tip-number">1</div>
+                        <h3>Verifique o Remetente</h3>
+                        <p>Sempre confirme se emails e mensagens realmente vieram de empresas oficiais</p>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-number">2</div>
+                        <h3>Desconfie de Urgência</h3>
+                        <p>Golpistas criam senso de urgência. Pare, respire e analise antes de agir</p>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-number">3</div>
+                        <h3>Verifique URLs</h3>
+                        <p>Confira se o endereço do site está correto e possui certificado de segurança (https)</p>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-number">4</div>
+                        <h3>Use Autenticação Dupla</h3>
+                        <p>Ative a verificação em duas etapas em todas as suas contas importantes</p>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-number">5</div>
+                        <h3>Mantenha Software Atualizado</h3>
+                        <p>Atualize sistemas, navegadores e antivírus regularmente</p>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-number">6</div>
+                        <h3>Educação Contínua</h3>
+                        <p>Mantenha-se informado sobre novos tipos de golpes e ameaças</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="teste" class="container">
+            <div class="quiz-section">
+                <div class="quiz-container">
+                    <h2 style="text-align: center; margin-bottom: 30px;">Teste seus Conhecimentos</h2>
+                    
+                    <div class="question">
+                        <h3>1. Você recebeu um email do "seu banco" pedindo para confirmar dados urgentemente. O que fazer?</h3>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(this, false)">Clicar no link imediatamente para não perder o prazo</div>
+                            <div class="option" onclick="selectOption(this, true)">Contatar o banco pelos canais oficiais para verificar</div>
+                            <div class="option" onclick="selectOption(this, false)">Responder o email com os dados solicitados</div>
+                            <div class="option" onclick="selectOption(this, false)">Ignorar completamente</div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <h3>2. O que caracteriza um link suspeito?</h3>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(this, false)">Possui https no início</div>
+                            <div class="option" onclick="selectOption(this, true)">Tem erros de ortografia no domínio (ex: gogle.com)</div>
+                            <div class="option" onclick="selectOption(this, false)">É enviado por email</div>
+                            <div class="option" onclick="selectOption(this, false)">Tem extensão .com</div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <h3>3. Alguém liga se passando pelo suporte técnico pedindo acesso ao seu computador. Você deve:</h3>
+                        <div class="options">
+                            <div class="option" onclick="selectOption(this, false)">Permitir o acesso para resolver o problema</div>
+                            <div class="option" onclick="selectOption(this, true)">Desligar e ligar para a empresa pelos canais oficiais</div>
+                            <div class="option" onclick="selectOption(this, false)">Pedir para ligar mais tarde</div>
+                            <div class="option" onclick="selectOption(this, false)">Dar apenas a senha do email</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="recursos" class="container">
+            <h2 class="section-title">Recursos Úteis</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 15px;">
+                    <h3>🚨 Como Denunciar</h3>
+                    <p>Se você foi vítima de golpe, denuncie:</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li>Delegacia de Crimes Virtuais</li>
+                        <li>Banco Central (para golpes bancários)</li>
+                        <li>Procon</li>
+                        <li>Safernet.org.br</li>
+                    </ul>
+                </div>
+                
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 15px;">
+                    <h3>🔍 Ferramentas de Verificação</h3>
+                    <p>Sites para verificar links suspeitos:</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li>VirusTotal.com</li>
+                        <li>URLVoid.com</li>
+                        <li>Google Safe Browsing</li>
+                        <li>Whois.net (para verificar domínios)</li>
+                    </ul>
+                </div>
+                
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 15px;">
+                    <h3>📚 Mantenha-se Informado</h3>
+                    <p>Acompanhe atualizações sobre segurança:</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li>CERT.br</li>
+                        <li>Sites oficiais dos bancos</li>
+                        <li>Boletins de segurança</li>
+                        <li>Cursos gratuitos online</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sobre</h3>
+                    <p>Este site foi criado para educar e conscientizar sobre os riscos da engenharia social e phishing.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>Em caso de dúvidas, procure sempre os canais oficiais das empresas e órgãos competentes.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Emergência</h3>
+                    <p>Se você foi vítima de golpe, procure imediatamente a polícia e entre em contato com seu banco.</p>
+                </div>
+            </div>
+            <p>&copy; 2025 Proteja-se Online. Material educativo para conscientização digital.</p>
+        </div>
+    </footer>
+
+    <script src="scrip.js"></script>
+</body>
+</html>
